@@ -265,7 +265,7 @@ libsepol2                           3.3-1build1                              deb
 libserd-0-0                         0.30.10-2                                deb     
 libshine3                           3.1.1-2                                  deb     
 libsixel1                           1.10.3-3                                 deb     
-libslang2                           2.3.2-5build4                            deb     
+libslang2                           2.3.2-5ubuntu0.1                         deb     
 libsm6                              2:1.2.3-1build2                          deb     
 libsmartcols1                       2.37.2-4ubuntu3.5                        deb     
 libsnapd-glib1                      1.60-0ubuntu1                            deb     
