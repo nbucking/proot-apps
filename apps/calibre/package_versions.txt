@@ -457,8 +457,8 @@ py3-soupsieve-pyc                         2.7-r1                   apk
 py3-speech-dispatcher                     0.12.1-r5                apk                         
 py3-typing-extensions                     4.16.0-r0                apk                         
 py3-typing-extensions-pyc                 4.16.0-r0                apk                         
-py3-tzdata                                2026.6-r0                apk                         
-py3-tzdata-pyc                            2026.6-r0                apk                         
+py3-tzdata                                2026.6-r1                apk                         
+py3-tzdata-pyc                            2026.6-r1                apk                         
 py3-tzlocal                               5.3.1-r1                 apk                         
 py3-tzlocal-pyc                           5.3.1-r1                 apk                         
 py3-webencodings                          0.5.1-r10                apk                         
