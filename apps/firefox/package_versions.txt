@@ -132,7 +132,7 @@ libexpat                   2.8.5-r0                 apk
 libffi                     3.8.0-r0                 apk           
 libflac                    1.5.0-r0                 apk           
 libgcc                     15.2.0-r9                apk           
-libglycin                  2.2.6-r0                 apk           
+libglycin                  2.2.6-r1                 apk           
 libgomp                    15.2.0-r9                apk           
 libhwy                     1.4.0-r1                 apk           
 libice                     1.1.2-r0                 apk           
