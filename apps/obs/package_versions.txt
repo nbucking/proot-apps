@@ -100,7 +100,7 @@ libcodec2-1.2                             1.2.0-2build1                         
 libcom-err2                               1.47.0-2.4~exp1ubuntu4.1                   deb     
 libcrypt1                                 1:4.4.36-4build1                           deb     
 libcryptsetup12                           2:2.7.0-1ubuntu4.2                         deb     
-libcups2t64                               2.4.7-1.2ubuntu7.14                        deb     
+libcups2t64                               2.4.7-1.2ubuntu7.16                        deb     
 libcurl3t64-gnutls                        8.5.0-2ubuntu10.15                         deb     
 libcurl4t64                               8.5.0-2ubuntu10.15                         deb     
 libdatrie1                                0.2.13-3build1                             deb     
@@ -393,7 +393,7 @@ libxdmcp6                                 1:1.1.3-0ubuntu6                      
 libxext6                                  2:1.3.4-1build2                            deb     
 libxfixes3                                1:6.0.0-2build1                            deb     
 libxfont2                                 1:2.0.6-1+deb13u1build0.24.04.2            deb     
-libxi6                                    2:1.8.1-1ubuntu0.1                         deb     
+libxi6                                    2:1.8.1-1ubuntu0.2                         deb     
 libxinerama1                              2:1.1.4-3build1                            deb     
 libxkbcommon-x11-0                        1.6.0-1build1                              deb     
 libxkbcommon0                             1.6.0-1build1                              deb     
