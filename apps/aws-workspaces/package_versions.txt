@@ -482,7 +482,7 @@ util-linux                      2.37.2-4ubuntu3.5                        deb
 vdpau-driver-all                1.4-3build2                              deb       
 wamerican                       2020.12.07-2                             deb       
 wget                            1.21.2-2ubuntu1.5                        deb       
-workspacesclient                2026.0.5676-1                            deb       
+workspacesclient                2026.1.5766-1                            deb       
 x11-common                      1:7.7+23ubuntu2                          deb       
 x11-xkb-utils                   7.7+5build4                              deb       
 xdg-dbus-proxy                  0.1.3-1ubuntu0.1                         deb       
