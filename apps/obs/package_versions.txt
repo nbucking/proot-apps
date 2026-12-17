@@ -66,9 +66,9 @@ libatspi2.0-0t64                          2.52.0-1build1                        
 libattr1                                  1:2.5.2-1ubuntu0.1                         deb     
 libaudit-common                           1:3.1.2-2.1build1.1                        deb     
 libaudit1                                 1:3.1.2-2.1build1.1                        deb     
-libavahi-client3                          0.8-13ubuntu6.2                            deb     
-libavahi-common-data                      0.8-13ubuntu6.2                            deb     
-libavahi-common3                          0.8-13ubuntu6.2                            deb     
+libavahi-client3                          0.8-13ubuntu6.3                            deb     
+libavahi-common-data                      0.8-13ubuntu6.3                            deb     
+libavahi-common3                          0.8-13ubuntu6.3                            deb     
 libavc1394-0                              0.5.4-5build3                              deb     
 libavcodec60                              7:6.1.1-3ubuntu5                           deb     
 libavdevice60                             7:6.1.1-3ubuntu5                           deb     
@@ -248,9 +248,9 @@ libproc2-0                                2:4.0.4-4ubuntu3.3                    
 libproxy1v5                               0.5.4-4build1                              deb     
 libpsl5t64                                0.21.2-1.1build1                           deb     
 libpulse0                                 1:16.1+dfsg1-2ubuntu10.1                   deb     
-libpython3.12-minimal                     3.12.3-1ubuntu0.18                         deb     
-libpython3.12-stdlib                      3.12.3-1ubuntu0.18                         deb     
-libpython3.12t64                          3.12.3-1ubuntu0.18                         deb     
+libpython3.12-minimal                     3.12.3-1ubuntu0.19                         deb     
+libpython3.12-stdlib                      3.12.3-1ubuntu0.19                         deb     
+libpython3.12t64                          3.12.3-1ubuntu0.19                         deb     
 libqrcodegencpp1                          1.8.0-1.2build1                            deb     
 libqt6core6t64                            6.4.2+dfsg-21.1build5                      deb     
 libqt6dbus6t64                            6.4.2+dfsg-21.1build5                      deb     
