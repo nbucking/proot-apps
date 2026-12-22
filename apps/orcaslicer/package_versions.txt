@@ -271,7 +271,7 @@ itoa                              1.0.17                                        
 jiff                              0.2.37                                                   rust-crate                   
 jiff-core                         0.1.0                                                    rust-crate                   
 jobserver                         0.1.35                                                   rust-crate                   
-jq                                1.7.1-3ubuntu0.24.04.3                                   deb                          
+jq                                1.7.1-3ubuntu0.24.04.4                                   deb                          
 keyboard-configuration            1.226ubuntu1.1                                           deb                          
 lazy_static                       1.5.0                                                    rust-crate                   
 liba52-0.7.4                      0.7.4-20build1                                           deb                          
@@ -518,7 +518,7 @@ libjpeg-turbo8                    2.1.5-2ubuntu2                                
 libjpeg-turbo8-dev                2.1.5-2ubuntu2                                           deb                          
 libjpeg8                          8c-2ubuntu11                                             deb                          
 libjpeg8-dev                      8c-2ubuntu11                                             deb                          
-libjq1                            1.7.1-3ubuntu0.24.04.3                                   deb                          
+libjq1                            1.7.1-3ubuntu0.24.04.4                                   deb                          
 libjson-c5                        0.17-1build1                                             deb                          
 libjson-glib-1.0-0                1.8.0-2build2                                            deb                          
 libjson-glib-1.0-common           1.8.0-2build2                                            deb                          
