@@ -297,7 +297,7 @@ libxvmc                      1.0.15-r0                apk
 libxxf86vm                   1.1.7-r0                 apk                         
 libzip                       1.12.1-r0                apk                         
 libzmq                       4.3.5-r2                 apk                         
-lilv-libs                    0.28.0-r0                apk                         
+lilv-libs                    0.28.0-r1                apk                         
 linux-raw-sys                0.9.4                    rust-crate                  
 llvm23-libs                  23.1.8-r1                apk                         
 log                          0.4.27                   rust-crate                  
