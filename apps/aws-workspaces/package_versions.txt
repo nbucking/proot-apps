@@ -118,7 +118,7 @@ libcolord2                      1.4.6-1                                  deb
 libcom-err2                     1.46.5-2ubuntu1.2                        deb       
 libcrack2                       2.9.6-3.4build4                          deb       
 libcrypt1                       1:4.4.27-1                               deb       
-libcryptsetup12                 2:2.4.3-1ubuntu1.3                       deb       
+libcryptsetup12                 2:2.4.3-1ubuntu1.5                       deb       
 libcups2                        2.4.1op1-1ubuntu4.24                     deb       
 libcurl4                        7.81.0-1ubuntu1.25                       deb       
 libdatrie1                      0.2.13-2                                 deb       
