@@ -381,7 +381,7 @@ pcre2                                     10.49-r0                 apk
 pillow                                    13.0.0                   python                      
 pixman                                    0.46.4-r0                apk                         
 pkgconf                                   3.0.12-r0                apk                         
-polkit-noelogind-libs                     128-r0                   apk                         
+polkit-noelogind-libs                     128-r1                   apk                         
 poppler                                   25.12.0-r1               apk                         
 ppv-lite86                                0.2.21                   rust-crate                  
 proc-macro2                               1.0.95                   rust-crate                  
